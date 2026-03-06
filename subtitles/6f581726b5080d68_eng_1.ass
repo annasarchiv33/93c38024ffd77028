@@ -1,0 +1,472 @@
+[Script Info]
+Title: 
+ScriptType: v4.00+
+WrapStyle: 0
+PlayResX: 1280
+PlayResY: 720
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,40,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1,0,2,20,20,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 1,0:00:03.10,0:00:05.85,Default,,0,0,0,,{\b1}♪{\b0}
+Dialogue: 1,0:00:18.49,0:00:20.40,Default,,0,0,0,,{\b1}[electronics beeping]{\b0}
+Dialogue: 1,0:00:20.45,0:00:22.87,Default,,0,0,0,,{\b1}♪{\b0}
+Dialogue: 1,0:00:30.04,0:00:32.29,Default,,0,0,0,,{\b1}[caller tone ringing]{\b0}
+Dialogue: 1,0:00:32.71,0:00:35.13,Default,,0,0,0,,{\b1}[WANG] Huh?\NWho the heck is this?{\b0}
+Dialogue: 1,0:00:36.63,0:00:39.13,Default,,0,0,0,,{\b1}[LOLI]\NHey, she asked you a question.{\b0}
+Dialogue: 1,0:00:41.09,0:00:43.51,Default,,0,0,0,,{\b1}[heavy breaths]{\b0}
+Dialogue: 1,0:00:43.93,0:00:45.60,Default,,0,0,0,,{\b1}Frickin' perv.{\b0}
+Dialogue: 1,0:00:45.64,0:00:46.81,Default,,0,0,0,,{\b1}Just hang up.{\b0}
+Dialogue: 1,0:00:46.85,0:00:48.89,Default,,0,0,0,,{\b1}[heavy breaths]{\b0}
+Dialogue: 1,0:00:48.93,0:00:52.23,Default,,0,0,0,,{\b1}♪{\b0}
+Dialogue: 1,0:02:32.29,0:02:34.87,Default,,0,0,0,,{\b1}[WANG] Technologies\Nfor a better future!{\b0}
+Dialogue: 1,0:02:34.92,0:02:36.96,Default,,0,0,0,,{\b1}This should be\Na safe place for you to rest!{\b0}
+Dialogue: 1,0:02:37.00,0:02:38.88,Default,,0,0,0,,{\b1}-Stop running arou--\N-[WANG] Loli!{\b0}
+Dialogue: 1,0:02:42.67,0:02:44.42,Default,,0,0,0,,{\b1}You've gotta become a hero.{\b0}
+Dialogue: 1,0:02:44.47,0:02:47.01,Default,,0,0,0,,{\b1}Then people\Nwill take us seriously.{\b0}
+Dialogue: 1,0:02:47.05,0:02:48.51,Default,,0,0,0,,{\b1}You'll make them!{\b0}
+Dialogue: 1,0:02:48.64,0:02:50.10,Default,,0,0,0,,{\b1}[gasps]{\b0}
+Dialogue: 1,0:02:50.39,0:02:52.26,Default,,0,0,0,,{\b1}Hmm.\NRight!{\b0}
+Dialogue: 1,0:02:52.31,0:02:53.48,Default,,0,0,0,,{\b1}[giggles]{\b0}
+Dialogue: 1,0:02:53.52,0:02:54.52,Default,,0,0,0,,{\b1}[phone buzzing]{\b0}
+Dialogue: 1,0:02:54.56,0:02:56.56,Default,,0,0,0,,{\b1}Who's calling so late?{\b0}
+Dialogue: 1,0:02:57.15,0:02:58.56,Default,,0,0,0,,{\b1}Hello?{\b0}
+Dialogue: 1,0:02:58.65,0:03:00.15,Default,,0,0,0,,{\b1}Whatcha want?{\b0}
+Dialogue: 1,0:03:00.73,0:03:03.28,Default,,0,0,0,,{\b1}Huh?\NWho the heck is this?{\b0}
+Dialogue: 1,0:03:05.70,0:03:07.49,Default,,0,0,0,,{\b1}Hey, she asked you a question.{\b0}
+Dialogue: 1,0:03:07.53,0:03:09.66,Default,,0,0,0,,{\b1}[heavy breaths]{\b0}
+Dialogue: 1,0:03:11.16,0:03:12.66,Default,,0,0,0,,{\b1}Frickin' perv.{\b0}
+Dialogue: 1,0:03:12.70,0:03:14.45,Default,,0,0,0,,{\b1}Ugh. Just hang up.{\b0}
+Dialogue: 1,0:03:15.20,0:03:16.71,Default,,0,0,0,,{\b1}[explosion]{\b0}
+Dialogue: 1,0:03:16.75,0:03:18.46,Default,,0,0,0,,{\b1}[both gasp]{\b0}
+Dialogue: 1,0:03:21.46,0:03:23.25,Default,,0,0,0,,{\b1}[LOLI]\NWhat was that?{\b0}
+Dialogue: 1,0:03:24.09,0:03:26.05,Default,,0,0,0,,{\b1}[electricity crackling]{\b0}
+Dialogue: 1,0:03:26.26,0:03:27.93,Default,,0,0,0,,{\b1}[alarm blaring]{\b0}
+Dialogue: 1,0:03:28.34,0:03:29.72,Default,,0,0,0,,{\b1}[maniacal laughter]{\b0}
+Dialogue: 1,0:03:29.76,0:03:31.22,Default,,0,0,0,,{\b1}[DJ SHINDIG]\NTear it down!{\b0}
+Dialogue: 1,0:03:31.26,0:03:32.89,Default,,0,0,0,,{\b1}Show that wall who's boss!{\b0}
+Dialogue: 1,0:03:32.93,0:03:34.89,Default,,0,0,0,,{\b1}♪ Duh-duh-na-nah! ♪{\b0}
+Dialogue: 1,0:03:34.93,0:03:36.10,Default,,0,0,0,,{\b1}What happened here?{\b0}
+Dialogue: 1,0:03:36.14,0:03:37.60,Default,,0,0,0,,{\b1}That sound!\NWhere...?{\b0}
+Dialogue: 1,0:03:37.64,0:03:39.56,Default,,0,0,0,,{\b1}-[gasps]\N-[humming]{\b0}
+Dialogue: 1,0:03:39.60,0:03:42.15,Default,,0,0,0,,{\b1}[DJ SHINDIG] Ooh!\NAnother party animal?{\b0}
+Dialogue: 1,0:03:42.19,0:03:43.36,Default,,0,0,0,,{\b1}Bring it on, bro!{\b0}
+Dialogue: 1,0:03:43.40,0:03:44.90,Default,,0,0,0,,{\b1}Dance with me, baby!{\b0}
+Dialogue: 1,0:03:44.94,0:03:46.11,Default,,0,0,0,,{\b1}What the...?{\b0}
+Dialogue: 1,0:03:46.15,0:03:47.53,Default,,0,0,0,,{\b1}Apprehend this fool!{\b0}
+Dialogue: 1,0:03:47.57,0:03:49.41,Default,,0,0,0,,{\b1}-What are you...?\N-[DJ Shindig humming]{\b0}
+Dialogue: 1,0:03:49.45,0:03:51.12,Default,,0,0,0,,{\b1}[laughs]{\b0}
+Dialogue: 1,0:03:52.12,0:03:54.08,Default,,0,0,0,,{\b1}-♪ Duh-duh-nah-duh! ♪\N-[all laughing]{\b0}
+Dialogue: 1,0:03:54.12,0:03:57.08,Default,,0,0,0,,{\b1}[LAB WORKER] All you gotta do\Nis let the music take control!{\b0}
+Dialogue: 1,0:03:57.12,0:03:58.46,Default,,0,0,0,,{\b1}[howling]{\b0}
+Dialogue: 1,0:03:58.50,0:03:59.92,Default,,0,0,0,,{\b1}[DJ SHINDIG] Quit gawking\Nand start walking!{\b0}
+Dialogue: 1,0:03:59.96,0:04:02.17,Default,,0,0,0,,{\b1}Get your asses\Nto the dance floor{\b0}
+Dialogue: 1,0:04:02.21,0:04:04.21,Default,,0,0,0,,{\b1}and stop crapping on my vibe.{\b0}
+Dialogue: 1,0:04:04.59,0:04:05.76,Default,,0,0,0,,{\b1}Wait a second.{\b0}
+Dialogue: 1,0:04:05.80,0:04:07.51,Default,,0,0,0,,{\b1}You're DJ Shindig!{\b0}
+Dialogue: 1,0:04:07.67,0:04:09.34,Default,,0,0,0,,{\b1}-[chuckles]\N-[DJ SHINDIG] Let's go!{\b0}
+Dialogue: 1,0:04:09.38,0:04:12.26,Default,,0,0,0,,{\b1}Guess there are some folks\Nthat still remember me!{\b0}
+Dialogue: 1,0:04:14.35,0:04:15.85,Default,,0,0,0,,{\b1}[ROCK]\NIt's the middle of the night,{\b0}
+Dialogue: 1,0:04:15.89,0:04:17.02,Default,,0,0,0,,{\b1}what's so urgent?{\b0}
+Dialogue: 1,0:04:17.06,0:04:18.48,Default,,0,0,0,,{\b1}[MALE WORKER 14A]\NI don't know.{\b0}
+Dialogue: 1,0:04:18.52,0:04:20.64,Default,,0,0,0,,{\b1}I only just found out\Nabout this, myself.{\b0}
+Dialogue: 1,0:04:20.69,0:04:21.98,Default,,0,0,0,,{\b1}Right this way, Mr. Rock.{\b0}
+Dialogue: 1,0:04:22.02,0:04:23.23,Default,,0,0,0,,{\b1}Who else was invited?{\b0}
+Dialogue: 1,0:04:23.27,0:04:25.78,Default,,0,0,0,,{\b1}Well, I showed\Nin the Treeman CEO.{\b0}
+Dialogue: 1,0:04:25.90,0:04:27.11,Default,,0,0,0,,{\b1}Mr. Shand.{\b0}
+Dialogue: 1,0:04:27.57,0:04:29.78,Default,,0,0,0,,{\b1}And Zac, from FO-MO,\Nis here as well.{\b0}
+Dialogue: 1,0:04:29.82,0:04:32.07,Default,,0,0,0,,{\b1}[footsteps receding]{\b0}
+Dialogue: 1,0:04:37.20,0:04:38.91,Default,,0,0,0,,{\b1}I didn't think you would show.{\b0}
+Dialogue: 1,0:04:39.12,0:04:40.96,Default,,0,0,0,,{\b1}You're getting up there,\Nold man.{\b0}
+Dialogue: 1,0:04:41.50,0:04:43.04,Default,,0,0,0,,{\b1}It's past your bedtime.{\b0}
+Dialogue: 1,0:04:43.33,0:04:44.88,Default,,0,0,0,,{\b1}[chuckles]{\b0}
+Dialogue: 1,0:04:45.55,0:04:47.46,Default,,0,0,0,,{\b1}Leave the humor in the past.{\b0}
+Dialogue: 1,0:04:47.55,0:04:49.55,Default,,0,0,0,,{\b1}It doesn't serve either of us.{\b0}
+Dialogue: 1,0:04:50.22,0:04:51.34,Default,,0,0,0,,{\b1}[chuckles]{\b0}
+Dialogue: 1,0:04:51.76,0:04:53.59,Default,,0,0,0,,{\b1}Fair.\NIt has been a while.{\b0}
+Dialogue: 1,0:04:53.64,0:04:54.76,Default,,0,0,0,,{\b1}How's your new life?{\b0}
+Dialogue: 1,0:04:54.81,0:04:56.01,Default,,0,0,0,,{\b1}All you dreamed of?{\b0}
+Dialogue: 1,0:04:56.06,0:04:57.85,Default,,0,0,0,,{\b1}You must at least be\Ngetting closer{\b0}
+Dialogue: 1,0:04:57.89,0:04:59.64,Default,,0,0,0,,{\b1}to your goal, right?{\b0}
+Dialogue: 1,0:04:59.68,0:05:00.81,Default,,0,0,0,,{\b1}[chuckles]{\b0}
+Dialogue: 1,0:05:00.85,0:05:02.31,Default,,0,0,0,,{\b1}Something like that.{\b0}
+Dialogue: 1,0:05:02.35,0:05:03.61,Default,,0,0,0,,{\b1}Oh, yeah.{\b0}
+Dialogue: 1,0:05:03.81,0:05:06.19,Default,,0,0,0,,{\b1}I saw on the news\Nthat you and DJ Shindig{\b0}
+Dialogue: 1,0:05:06.23,0:05:08.40,Default,,0,0,0,,{\b1}are officially parting ways.{\b0}
+Dialogue: 1,0:05:09.53,0:05:11.24,Default,,0,0,0,,{\b1}His era's over.{\b0}
+Dialogue: 1,0:05:11.32,0:05:13.99,Default,,0,0,0,,{\b1}He was the first product\Nof our platform.{\b0}
+Dialogue: 1,0:05:15.24,0:05:16.87,Default,,0,0,0,,{\b1}It's crazy to think back on.{\b0}
+Dialogue: 1,0:05:16.91,0:05:18.75,Default,,0,0,0,,{\b1}Who would've guessed\Na wacky DJ{\b0}
+Dialogue: 1,0:05:18.79,0:05:20.70,Default,,0,0,0,,{\b1}could become such\Na household name?{\b0}
+Dialogue: 1,0:05:20.75,0:05:22.17,Default,,0,0,0,,{\b1}-Yeah!\N-[ZAC] He grabbed the title{\b0}
+Dialogue: 1,0:05:22.21,0:05:24.21,Default,,0,0,0,,{\b1}of X faster than anyone else.{\b0}
+Dialogue: 1,0:05:24.25,0:05:26.25,Default,,0,0,0,,{\b1}♪{\b0}
+Dialogue: 1,0:05:27.17,0:05:30.92,Default,,0,0,0,,{\b1}To this day,\Nhe still holds the record.{\b0}
+Dialogue: 1,0:05:32.34,0:05:35.76,Default,,0,0,0,,{\b1}[DJ SHINDIG] Let my nasty\Nbeats bump your mortal soul!{\b0}
+Dialogue: 1,0:05:35.80,0:05:37.64,Default,,0,0,0,,{\b1}Give yourselves over!{\b0}
+Dialogue: 1,0:05:37.68,0:05:39.27,Default,,0,0,0,,{\b1}The party has arrived!{\b0}
+Dialogue: 1,0:05:39.31,0:05:41.89,Default,,0,0,0,,{\b1}You can't beat it,\Nso you might as well join it!{\b0}
+Dialogue: 1,0:05:41.94,0:05:44.19,Default,,0,0,0,,{\b1}I wanna see you\Nk-k-k-k-karate chop{\b0}
+Dialogue: 1,0:05:44.23,0:05:47.44,Default,,0,0,0,,{\b1}your troubles and flush\Nyour sorrows down the john!{\b0}
+Dialogue: 1,0:05:47.48,0:05:49.19,Default,,0,0,0,,{\b1}-[maniacal laughter]\N-If you wanna sweat,{\b0}
+Dialogue: 1,0:05:49.23,0:05:52.53,Default,,0,0,0,,{\b1}you'll have to turn up the heat\Non your fancy gear!{\b0}
+Dialogue: 1,0:05:52.57,0:05:54.45,Default,,0,0,0,,{\b1}-[alarm blaring]\N-[maniacal laughter]{\b0}
+Dialogue: 1,0:05:55.57,0:05:57.16,Default,,0,0,0,,{\b1}[ZAC]\NLike you said, when something{\b0}
+Dialogue: 1,0:05:57.20,0:05:59.74,Default,,0,0,0,,{\b1}doesn't serve you,\Nleave it in the past.{\b0}
+Dialogue: 1,0:05:59.79,0:06:01.75,Default,,0,0,0,,{\b1}The termination\Nof Shindig's contract{\b0}
+Dialogue: 1,0:06:01.79,0:06:04.83,Default,,0,0,0,,{\b1}marks the completion\Nof FO-MO's first phase.{\b0}
+Dialogue: 1,0:06:05.37,0:06:07.84,Default,,0,0,0,,{\b1}I told you that\Nyou should handpick your heroes{\b0}
+Dialogue: 1,0:06:07.88,0:06:09.80,Default,,0,0,0,,{\b1}and keep them on a tight leash.{\b0}
+Dialogue: 1,0:06:09.84,0:06:12.67,Default,,0,0,0,,{\b1}They need to be\Ngoverned with an iron fist.{\b0}
+Dialogue: 1,0:06:12.84,0:06:14.01,Default,,0,0,0,,{\b1}That's boring.{\b0}
+Dialogue: 1,0:06:14.05,0:06:15.72,Default,,0,0,0,,{\b1}And it goes against the point.{\b0}
+Dialogue: 1,0:06:16.05,0:06:18.85,Default,,0,0,0,,{\b1}With enough passion,\Nanyone can become a hero.{\b0}
+Dialogue: 1,0:06:19.35,0:06:21.22,Default,,0,0,0,,{\b1}Sure, if they're lucky.{\b0}
+Dialogue: 1,0:06:22.23,0:06:25.06,Default,,0,0,0,,{\b1}But these grassroots heroes\Nlack etiquette.{\b0}
+Dialogue: 1,0:06:25.39,0:06:29.02,Default,,0,0,0,,{\b1}You don't want to spoil\Nthe game for everyone, right?{\b0}
+Dialogue: 1,0:06:31.07,0:06:32.53,Default,,0,0,0,,{\b1}[sighs]{\b0}
+Dialogue: 1,0:06:33.03,0:06:34.40,Default,,0,0,0,,{\b1}[ROCK]\NOh.{\b0}
+Dialogue: 1,0:06:34.45,0:06:36.40,Default,,0,0,0,,{\b1}I see you've already begun.{\b0}
+Dialogue: 1,0:06:44.41,0:06:46.12,Default,,0,0,0,,{\b1}Sorry, had to whiz.{\b0}
+Dialogue: 1,0:06:46.17,0:06:47.71,Default,,0,0,0,,{\b1}Oops.{\b0}
+Dialogue: 1,0:06:47.75,0:06:49.50,Default,,0,0,0,,{\b1}[KING] We have gathered\Nto discuss a breakthrough{\b0}
+Dialogue: 1,0:06:49.54,0:06:51.30,Default,,0,0,0,,{\b1}in Research Project Zero.{\b0}
+Dialogue: 1,0:06:51.38,0:06:53.46,Default,,0,0,0,,{\b1}A secret investigation.{\b0}
+Dialogue: 1,0:06:54.13,0:06:56.55,Default,,0,0,0,,{\b1}Our findings have been grave.{\b0}
+Dialogue: 1,0:06:56.59,0:06:59.39,Default,,0,0,0,,{\b1}Hence the meeting\Non such short notice.{\b0}
+Dialogue: 1,0:07:00.22,0:07:02.31,Default,,0,0,0,,{\b1}I will now ask Professor Luo{\b0}
+Dialogue: 1,0:07:02.35,0:07:05.06,Default,,0,0,0,,{\b1}to go into detail\Nabout his research.{\b0}
+Dialogue: 1,0:07:06.06,0:07:08.69,Default,,0,0,0,,{\b1}The incident at District\NSeventy's orphanage{\b0}
+Dialogue: 1,0:07:08.73,0:07:10.40,Default,,0,0,0,,{\b1}exposed a new threat.{\b0}
+Dialogue: 1,0:07:10.44,0:07:14.07,Default,,0,0,0,,{\b1}A mysterious and powerful\Nsubstance we are calling Fear.{\b0}
+Dialogue: 1,0:07:14.36,0:07:16.20,Default,,0,0,0,,{\b1}We've been running tests\Non samples{\b0}
+Dialogue: 1,0:07:16.24,0:07:18.20,Default,,0,0,0,,{\b1}of Fear for an entire year now.{\b0}
+Dialogue: 1,0:07:18.24,0:07:19.53,Default,,0,0,0,,{\b1}-[thuds]\N-Hey.{\b0}
+Dialogue: 1,0:07:19.57,0:07:22.53,Default,,0,0,0,,{\b1}-What's going on outside?\N-Oh, God!{\b0}
+Dialogue: 1,0:07:22.58,0:07:24.62,Default,,0,0,0,,{\b1}Stop cowering\Nand go lock the doors!{\b0}
+Dialogue: 1,0:07:24.66,0:07:26.66,Default,,0,0,0,,{\b1}We can't let these\Nsamples get out!{\b0}
+Dialogue: 1,0:07:27.21,0:07:28.96,Default,,0,0,0,,{\b1}-Call the Commission now!\N-[alarms blaring]{\b0}
+Dialogue: 1,0:07:29.00,0:07:30.33,Default,,0,0,0,,{\b1}[laughs]{\b0}
+Dialogue: 1,0:07:30.54,0:07:32.38,Default,,0,0,0,,{\b1}[DJ SHINDIG]\NThere you go!{\b0}
+Dialogue: 1,0:07:32.42,0:07:35.71,Default,,0,0,0,,{\b1}You science freaks really know\Nto get your Bunsens burnin'!{\b0}
+Dialogue: 1,0:07:35.76,0:07:37.84,Default,,0,0,0,,{\b1}And you know\NI love a smoke machine.{\b0}
+Dialogue: 1,0:07:37.88,0:07:41.81,Default,,0,0,0,,{\b1}'Cause where there's smoke,\Nthere's fire!{\b0}
+Dialogue: 1,0:07:42.51,0:07:43.85,Default,,0,0,0,,{\b1}Let's get!{\b0}
+Dialogue: 1,0:07:43.89,0:07:45.02,Default,,0,0,0,,{\b1}[explosion]{\b0}
+Dialogue: 1,0:07:45.06,0:07:46.47,Default,,0,0,0,,{\b1}This party!{\b0}
+Dialogue: 1,0:07:46.52,0:07:47.85,Default,,0,0,0,,{\b1}[explosion]{\b0}
+Dialogue: 1,0:07:47.89,0:07:50.23,Default,,0,0,0,,{\b1}Started!{\b0}
+Dialogue: 1,0:07:50.27,0:07:52.23,Default,,0,0,0,,{\b1}[explosions]{\b0}
+Dialogue: 1,0:07:56.32,0:07:58.28,Default,,0,0,0,,{\b1}[clatters]{\b0}
+Dialogue: 1,0:07:58.99,0:08:00.53,Default,,0,0,0,,{\b1}[exhales]{\b0}
+Dialogue: 1,0:08:00.66,0:08:03.66,Default,,0,0,0,,{\b1}So, that's where\Nyou've been hiding.{\b0}
+Dialogue: 1,0:08:05.66,0:08:06.70,Default,,0,0,0,,{\b1}[gasps]{\b0}
+Dialogue: 1,0:08:06.75,0:08:08.08,Default,,0,0,0,,{\b1}Nuonuo!{\b0}
+Dialogue: 1,0:08:08.12,0:08:09.67,Default,,0,0,0,,{\b1}[panting]{\b0}
+Dialogue: 1,0:08:09.83,0:08:11.75,Default,,0,0,0,,{\b1}Where the heck are you going?{\b0}
+Dialogue: 1,0:08:13.04,0:08:14.71,Default,,0,0,0,,{\b1}You're wasted!\NYou need help!{\b0}
+Dialogue: 1,0:08:14.75,0:08:17.63,Default,,0,0,0,,{\b1}-Please! Let me out!\N-I know it's him.{\b0}
+Dialogue: 1,0:08:17.67,0:08:19.34,Default,,0,0,0,,{\b1}The creep came for me.{\b0}
+Dialogue: 1,0:08:19.38,0:08:20.72,Default,,0,0,0,,{\b1}I can't sit still!{\b0}
+Dialogue: 1,0:08:20.76,0:08:22.97,Default,,0,0,0,,{\b1}It's like you said,\Nwe should fight!{\b0}
+Dialogue: 1,0:08:23.01,0:08:23.97,Default,,0,0,0,,{\b1}Imma mess him up!{\b0}
+Dialogue: 1,0:08:24.01,0:08:25.51,Default,,0,0,0,,{\b1}It's too risky!\NCome on.{\b0}
+Dialogue: 1,0:08:25.56,0:08:28.19,Default,,0,0,0,,{\b1}-You're drunk! Open up!\N-[WANG] No, I'm not!{\b0}
+Dialogue: 1,0:08:28.23,0:08:30.19,Default,,0,0,0,,{\b1}My head's clearer than ever.{\b0}
+Dialogue: 1,0:08:30.81,0:08:33.31,Default,,0,0,0,,{\b1}I won't let him\Ncome for you, too!{\b0}
+Dialogue: 1,0:08:33.90,0:08:35.57,Default,,0,0,0,,{\b1}[inhales]{\b0}
+Dialogue: 1,0:08:37.82,0:08:38.99,Default,,0,0,0,,{\b1}Damn!{\b0}
+Dialogue: 1,0:08:39.03,0:08:40.40,Default,,0,0,0,,{\b1}Why give me\Na stupid access card{\b0}
+Dialogue: 1,0:08:40.45,0:08:42.24,Default,,0,0,0,,{\b1}if it's totally useless?{\b0}
+Dialogue: 1,0:08:46.87,0:08:48.41,Default,,0,0,0,,{\b1}[DJ SHINDIG]\NYou're kidding!{\b0}
+Dialogue: 1,0:08:48.66,0:08:50.66,Default,,0,0,0,,{\b1}You spend all day\Nlooking for something,{\b0}
+Dialogue: 1,0:08:50.71,0:08:53.29,Default,,0,0,0,,{\b1}and it turns up\Nthe second you cut loose.{\b0}
+Dialogue: 1,0:08:53.50,0:08:57.42,Default,,0,0,0,,{\b1}All this destruction,\Njust for one little prize.{\b0}
+Dialogue: 1,0:08:57.80,0:09:00.09,Default,,0,0,0,,{\b1}Ohh. And there she is.{\b0}
+Dialogue: 1,0:09:00.13,0:09:01.80,Default,,0,0,0,,{\b1}[MANAGER 14A]\NStop! Stay back.{\b0}
+Dialogue: 1,0:09:01.84,0:09:03.76,Default,,0,0,0,,{\b1}I can't let you\Ncome any closer!{\b0}
+Dialogue: 1,0:09:03.97,0:09:05.85,Default,,0,0,0,,{\b1}If you tamper\Nwith those containers,{\b0}
+Dialogue: 1,0:09:05.89,0:09:07.01,Default,,0,0,0,,{\b1}you doom everyone here!{\b0}
+Dialogue: 1,0:09:07.06,0:09:08.68,Default,,0,0,0,,{\b1}[DJ SHINDIG]\NYada, yada, yada.{\b0}
+Dialogue: 1,0:09:08.85,0:09:11.81,Default,,0,0,0,,{\b1}If you wanna chat,\Nthen give me the deets.{\b0}
+Dialogue: 1,0:09:12.19,0:09:14.48,Default,,0,0,0,,{\b1}What's in the tubes, compadre?{\b0}
+Dialogue: 1,0:09:15.31,0:09:16.65,Default,,0,0,0,,{\b1}[groaning]{\b0}
+Dialogue: 1,0:09:16.73,0:09:18.86,Default,,0,0,0,,{\b1}-Get off me!\N-[chuckles]{\b0}
+Dialogue: 1,0:09:18.99,0:09:20.90,Default,,0,0,0,,{\b1}If you're not\Nin the mood to tell,{\b0}
+Dialogue: 1,0:09:20.99,0:09:23.28,Default,,0,0,0,,{\b1}I suppose\NI'll allow you to show.{\b0}
+Dialogue: 1,0:09:23.32,0:09:27.33,Default,,0,0,0,,{\b1}Open up the container\Nand lemme find out for myself.{\b0}
+Dialogue: 1,0:09:27.66,0:09:28.79,Default,,0,0,0,,{\b1}I'd never!{\b0}
+Dialogue: 1,0:09:28.83,0:09:30.96,Default,,0,0,0,,{\b1}I won't do a word you say!{\b0}
+Dialogue: 1,0:09:31.00,0:09:32.21,Default,,0,0,0,,{\b1}I won't!{\b0}
+Dialogue: 1,0:09:32.25,0:09:35.29,Default,,0,0,0,,{\b1}Ev-even if I told you,\Na moron like you{\b0}
+Dialogue: 1,0:09:35.34,0:09:36.38,Default,,0,0,0,,{\b1}wouldn't understand!{\b0}
+Dialogue: 1,0:09:36.42,0:09:38.67,Default,,0,0,0,,{\b1}[chuckles]\NI'd rather die.{\b0}
+Dialogue: 1,0:09:38.88,0:09:40.38,Default,,0,0,0,,{\b1}Go on!\NKill me!{\b0}
+Dialogue: 1,0:09:40.42,0:09:41.80,Default,,0,0,0,,{\b1}[laughs]{\b0}
+Dialogue: 1,0:09:41.84,0:09:43.89,Default,,0,0,0,,{\b1}[MANAGER 14A]\NYou really gonna make me wait?{\b0}
+Dialogue: 1,0:09:43.93,0:09:45.14,Default,,0,0,0,,{\b1}Do it quick!{\b0}
+Dialogue: 1,0:09:45.18,0:09:46.55,Default,,0,0,0,,{\b1}[DJ SHINDIG]\NLet it out, my friend!{\b0}
+Dialogue: 1,0:09:46.60,0:09:48.01,Default,,0,0,0,,{\b1}Nothing beats the high{\b0}
+Dialogue: 1,0:09:48.06,0:09:51.43,Default,,0,0,0,,{\b1}-a good party can bring!\N-[WANG] Let him go!{\b0}
+Dialogue: 1,0:09:53.19,0:09:56.69,Default,,0,0,0,,{\b1}I'm the one you want,\Nso come at me!{\b0}
+Dialogue: 1,0:09:57.27,0:09:59.61,Default,,0,0,0,,{\b1}[whistles]\NNow, who are you?{\b0}
+Dialogue: 1,0:09:59.65,0:10:01.94,Default,,0,0,0,,{\b1}A fan looking for an autograph?{\b0}
+Dialogue: 1,0:10:01.99,0:10:03.65,Default,,0,0,0,,{\b1}[chuckles]{\b0}
+Dialogue: 1,0:10:05.16,0:10:06.41,Default,,0,0,0,,{\b1}Chillax, babygirl.{\b0}
+Dialogue: 1,0:10:06.45,0:10:08.99,Default,,0,0,0,,{\b1}There's enough\NShindig to go around.{\b0}
+Dialogue: 1,0:10:09.83,0:10:11.33,Default,,0,0,0,,{\b1}Hmm?{\b0}
+Dialogue: 1,0:10:12.12,0:10:13.66,Default,,0,0,0,,{\b1}[growls]\NYou creep!{\b0}
+Dialogue: 1,0:10:13.71,0:10:16.00,Default,,0,0,0,,{\b1}The least you could do\Nis lemme see your face!{\b0}
+Dialogue: 1,0:10:16.04,0:10:17.29,Default,,0,0,0,,{\b1}Take it off!{\b0}
+Dialogue: 1,0:10:17.67,0:10:19.59,Default,,0,0,0,,{\b1}-The hell?\N-You follow me home.{\b0}
+Dialogue: 1,0:10:19.63,0:10:21.21,Default,,0,0,0,,{\b1}You call me and mouth breathe.{\b0}
+Dialogue: 1,0:10:21.26,0:10:22.92,Default,,0,0,0,,{\b1}I deserve to see\Nwhat you're hiding{\b0}
+Dialogue: 1,0:10:22.97,0:10:24.05,Default,,0,0,0,,{\b1}-behind that stupid mask!\N-[DJ SHINDIG] Huh?{\b0}
+Dialogue: 1,0:10:24.09,0:10:25.59,Default,,0,0,0,,{\b1}What are you talking about?{\b0}
+Dialogue: 1,0:10:25.63,0:10:27.97,Default,,0,0,0,,{\b1}Someone get this crazy\Nchick off me!{\b0}
+Dialogue: 1,0:10:28.01,0:10:29.43,Default,,0,0,0,,{\b1}Feel that?{\b0}
+Dialogue: 1,0:10:29.47,0:10:31.60,Default,,0,0,0,,{\b1}Now you know that\Njust 'cause a girl is cute{\b0}
+Dialogue: 1,0:10:31.64,0:10:33.06,Default,,0,0,0,,{\b1}and friendly doesn't mean{\b0}
+Dialogue: 1,0:10:33.10,0:10:35.23,Default,,0,0,0,,{\b1}she's an easy target\Nfor your sadistic bullcrap!{\b0}
+Dialogue: 1,0:10:35.85,0:10:38.61,Default,,0,0,0,,{\b1}Pretty isn't the same\Nas fragile, you get it?{\b0}
+Dialogue: 1,0:10:38.65,0:10:40.82,Default,,0,0,0,,{\b1}-Don't misunderestimate me!\N-[panting]{\b0}
+Dialogue: 1,0:10:40.86,0:10:42.53,Default,,0,0,0,,{\b1}And no more staring!{\b0}
+Dialogue: 1,0:10:42.65,0:10:44.36,Default,,0,0,0,,{\b1}You piece of trash!{\b0}
+Dialogue: 1,0:10:44.40,0:10:46.11,Default,,0,0,0,,{\b1}You can wear a dorky mask.{\b0}
+Dialogue: 1,0:10:46.16,0:10:47.78,Default,,0,0,0,,{\b1}But I know{\b0}
+Dialogue: 1,0:10:47.82,0:10:49.03,Default,,0,0,0,,{\b1}-you're perving out under\Nthere! -[DJ SHINDIG] Yeesh,{\b0}
+Dialogue: 1,0:10:49.08,0:10:50.83,Default,,0,0,0,,{\b1}talk about crazy.\NShe's insane,{\b0}
+Dialogue: 1,0:10:50.87,0:10:52.83,Default,,0,0,0,,{\b1}I didn't even have\Nto use my powers.{\b0}
+Dialogue: 1,0:10:53.25,0:10:55.41,Default,,0,0,0,,{\b1}Hey.\NBall brain!{\b0}
+Dialogue: 1,0:10:55.62,0:10:56.83,Default,,0,0,0,,{\b1}You think I'm insane?{\b0}
+Dialogue: 1,0:10:56.87,0:10:58.67,Default,,0,0,0,,{\b1}Really?\NReally?{\b0}
+Dialogue: 1,0:10:58.96,0:11:00.96,Default,,0,0,0,,{\b1}If you're right\Nand I am crazy.{\b0}
+Dialogue: 1,0:11:01.04,0:11:03.51,Default,,0,0,0,,{\b1}It's 'cause\Nyou made me this way!{\b0}
+Dialogue: 1,0:11:03.84,0:11:05.67,Default,,0,0,0,,{\b1}[DJ SHINDIG]\NBall brain?{\b0}
+Dialogue: 1,0:11:05.76,0:11:09.05,Default,,0,0,0,,{\b1}You think we're tight enough\Nto be using lame-ass nicknames?{\b0}
+Dialogue: 1,0:11:09.10,0:11:11.01,Default,,0,0,0,,{\b1}[grunts]{\b0}
+Dialogue: 1,0:11:11.05,0:11:12.22,Default,,0,0,0,,{\b1}[thwacks]{\b0}
+Dialogue: 1,0:11:12.35,0:11:14.60,Default,,0,0,0,,{\b1}-[explosion]\N-[rumbling]{\b0}
+Dialogue: 1,0:11:15.85,0:11:18.27,Default,,0,0,0,,{\b1}[LOLI] That's the part\Nyou're mad about?{\b0}
+Dialogue: 1,0:11:18.31,0:11:19.90,Default,,0,0,0,,{\b1}[yelling]{\b0}
+Dialogue: 1,0:11:20.94,0:11:22.23,Default,,0,0,0,,{\b1}Loli?{\b0}
+Dialogue: 1,0:11:22.27,0:11:24.61,Default,,0,0,0,,{\b1}When'd you get suited up?{\b0}
+Dialogue: 1,0:11:24.90,0:11:26.86,Default,,0,0,0,,{\b1}We haven't even\Ntuned that thing!{\b0}
+Dialogue: 1,0:11:26.90,0:11:28.32,Default,,0,0,0,,{\b1}[chuckles]{\b0}
+Dialogue: 1,0:11:28.87,0:11:31.70,Default,,0,0,0,,{\b1}I'm just taking it out\Nfor a little test drive!{\b0}
+Dialogue: 1,0:11:33.95,0:11:35.00,Default,,0,0,0,,{\b1}Boss!{\b0}
+Dialogue: 1,0:11:35.66,0:11:37.79,Default,,0,0,0,,{\b1}The Glimmer Laboratory\Nis under attack!{\b0}
+Dialogue: 1,0:11:37.83,0:11:41.84,Default,,0,0,0,,{\b1}[panting] There-there was\Na huge explosion!{\b0}
+Dialogue: 1,0:11:42.13,0:11:43.25,Default,,0,0,0,,{\b1}An attack?{\b0}
+Dialogue: 1,0:11:43.30,0:11:44.55,Default,,0,0,0,,{\b1}But by whom?{\b0}
+Dialogue: 1,0:11:44.59,0:11:46.01,Default,,0,0,0,,{\b1}Don't tell me Lab Zero is...{\b0}
+Dialogue: 1,0:11:46.05,0:11:47.63,Default,,0,0,0,,{\b1}[WORKER 14A]\NThat's all I know, sir.{\b0}
+Dialogue: 1,0:11:47.68,0:11:49.47,Default,,0,0,0,,{\b1}We have staff members\Nheaded there right now!{\b0}
+Dialogue: 1,0:11:49.51,0:11:51.10,Default,,0,0,0,,{\b1}[KING]\NThis is an emergency.{\b0}
+Dialogue: 1,0:11:51.18,0:11:54.60,Default,,0,0,0,,{\b1}Send a team of heroes\Nto render aid immediately.{\b0}
+Dialogue: 1,0:11:55.06,0:11:57.06,Default,,0,0,0,,{\b1}What a time for a disaster.{\b0}
+Dialogue: 1,0:11:57.10,0:11:59.40,Default,,0,0,0,,{\b1}♪{\b0}
+Dialogue: 1,0:11:59.77,0:12:03.11,Default,,0,0,0,,{\b1}Hey, so is it cool for me\Nto post about this on FO-MO?{\b0}
+Dialogue: 1,0:12:03.15,0:12:05.53,Default,,0,0,0,,{\b1}Things are already\Nchaotic enough.{\b0}
+Dialogue: 1,0:12:06.36,0:12:08.40,Default,,0,0,0,,{\b1}I'll get Ghostblade\Non the scene.{\b0}
+Dialogue: 1,0:12:08.45,0:12:11.20,Default,,0,0,0,,{\b1}♪{\b0}
+Dialogue: 1,0:12:11.58,0:12:13.62,Default,,0,0,0,,{\b1}[busy tone]{\b0}
+Dialogue: 1,0:12:15.12,0:12:16.91,Default,,0,0,0,,{\b1}No response?\NHuh.{\b0}
+Dialogue: 1,0:12:16.95,0:12:18.58,Default,,0,0,0,,{\b1}Maybe it's a sign\Nto add some length{\b0}
+Dialogue: 1,0:12:18.62,0:12:20.38,Default,,0,0,0,,{\b1}to your boy's leash.{\b0}
+Dialogue: 1,0:12:21.21,0:12:22.88,Default,,0,0,0,,{\b1}Who is he talking to?{\b0}
+Dialogue: 1,0:12:23.09,0:12:25.67,Default,,0,0,0,,{\b1}What could possibly\Nbe so important?{\b0}
+Dialogue: 1,0:12:25.96,0:12:28.13,Default,,0,0,0,,{\b1}[party cheer]{\b0}
+Dialogue: 1,0:12:28.55,0:12:30.68,Default,,0,0,0,,{\b1}[maniacal laughter]{\b0}
+Dialogue: 1,0:12:31.84,0:12:33.68,Default,,0,0,0,,{\b1}[maniacal laughter]{\b0}
+Dialogue: 1,0:12:44.77,0:12:46.32,Default,,0,0,0,,{\b1}[shatters]{\b0}
+Dialogue: 1,0:12:46.40,0:12:48.24,Default,,0,0,0,,{\b1}[all grunt]{\b0}
+Dialogue: 1,0:12:50.45,0:12:54.12,Default,,0,0,0,,{\b1}[all groan]{\b0}
+Dialogue: 1,0:12:55.24,0:12:56.49,Default,,0,0,0,,{\b1}[thuds]{\b0}
+Dialogue: 1,0:12:59.16,0:13:00.75,Default,,0,0,0,,{\b1}[maniacal laughter]{\b0}
+Dialogue: 1,0:13:00.91,0:13:03.29,Default,,0,0,0,,{\b1}[all growl]{\b0}
+Dialogue: 1,0:13:05.59,0:13:07.42,Default,,0,0,0,,{\b1}♪{\b0}
+Dialogue: 1,0:13:15.68,0:13:17.31,Default,,0,0,0,,{\b1}[thwacks]{\b0}
+Dialogue: 1,0:13:17.56,0:13:18.93,Default,,0,0,0,,{\b1}[thuds]{\b0}
+Dialogue: 1,0:13:19.02,0:13:21.98,Default,,0,0,0,,{\b1}♪{\b0}
+Dialogue: 1,0:13:22.02,0:13:23.61,Default,,0,0,0,,{\b1}[sighs]{\b0}
+Dialogue: 1,0:13:26.94,0:13:28.19,Default,,0,0,0,,{\b1}[DJ SHINDIG]\NHey, kid.{\b0}
+Dialogue: 1,0:13:28.23,0:13:30.44,Default,,0,0,0,,{\b1}That's some nice armor\Nyou've got.{\b0}
+Dialogue: 1,0:13:30.69,0:13:33.16,Default,,0,0,0,,{\b1}It shouldn't be\Nwasted on a noob.{\b0}
+Dialogue: 1,0:13:34.78,0:13:36.16,Default,,0,0,0,,{\b1}Now, hand it over.{\b0}
+Dialogue: 1,0:13:36.20,0:13:37.99,Default,,0,0,0,,{\b1}That gear could be\Nthe first domino{\b0}
+Dialogue: 1,0:13:38.03,0:13:39.95,Default,,0,0,0,,{\b1}in Shindig's big comeback!{\b0}
+Dialogue: 1,0:13:40.00,0:13:41.41,Default,,0,0,0,,{\b1}Ya busted, ball brain.{\b0}
+Dialogue: 1,0:13:41.46,0:13:43.79,Default,,0,0,0,,{\b1}I've got your\Nwhole face memorized.{\b0}
+Dialogue: 1,0:13:43.83,0:13:46.04,Default,,0,0,0,,{\b1}Now, knock him dead, Loli-girl!{\b0}
+Dialogue: 1,0:13:46.09,0:13:49.38,Default,,0,0,0,,{\b1}Show that freak he picked\Non the wrong ladies!{\b0}
+Dialogue: 1,0:13:49.92,0:13:51.59,Default,,0,0,0,,{\b1}[DJ SHINDIG]\NCome on.{\b0}
+Dialogue: 1,0:13:51.63,0:13:53.76,Default,,0,0,0,,{\b1}Getting to donate your armor\Nto an old-school top hero{\b0}
+Dialogue: 1,0:13:53.80,0:13:55.51,Default,,0,0,0,,{\b1}is an honor anyone\Nwith their head{\b0}
+Dialogue: 1,0:13:55.55,0:13:57.72,Default,,0,0,0,,{\b1}screwed on straight\Nwould kill for!{\b0}
+Dialogue: 1,0:14:00.85,0:14:02.93,Default,,0,0,0,,{\b1}Fine, then I'll make\Nyou play nice.{\b0}
+Dialogue: 1,0:14:02.98,0:14:05.56,Default,,0,0,0,,{\b1}When I'm done,\Nyou'll be fighting to be{\b0}
+Dialogue: 1,0:14:05.61,0:14:08.02,Default,,0,0,0,,{\b1}the leader of my new fan club!{\b0}
+Dialogue: 1,0:14:08.90,0:14:10.61,Default,,0,0,0,,{\b1}[whirring]{\b0}
+Dialogue: 1,0:14:12.99,0:14:15.03,Default,,0,0,0,,{\b1}Let it rush\Nthrough your veins.{\b0}
+Dialogue: 1,0:14:15.07,0:14:17.62,Default,,0,0,0,,{\b1}It's time to party!{\b0}
+Dialogue: 1,0:14:17.66,0:14:19.95,Default,,0,0,0,,{\b1}[maniacal laughter]{\b0}
+Dialogue: 1,0:14:21.83,0:14:23.25,Default,,0,0,0,,{\b1}[LOLI]\NAre you done?{\b0}
+Dialogue: 1,0:14:23.41,0:14:24.67,Default,,0,0,0,,{\b1}Huh?{\b0}
+Dialogue: 1,0:14:24.91,0:14:26.13,Default,,0,0,0,,{\b1}What in the hell?{\b0}
+Dialogue: 1,0:14:26.50,0:14:28.25,Default,,0,0,0,,{\b1}♪ Clap your hands\Nand stomp your feet! ♪{\b0}
+Dialogue: 1,0:14:28.29,0:14:29.96,Default,,0,0,0,,{\b1}♪ Get down\Nto ol' Shindig's beat! ♪{\b0}
+Dialogue: 1,0:14:30.00,0:14:31.55,Default,,0,0,0,,{\b1}♪ Take a walk down my street! ♪{\b0}
+Dialogue: 1,0:14:31.59,0:14:33.84,Default,,0,0,0,,{\b1}♪ Betcha can't handle\Nthat Shindig hea-- ♪{\b0}
+Dialogue: 1,0:14:34.51,0:14:36.47,Default,,0,0,0,,{\b1}-Hey! What the--\N-[LOLI] Will you shut up?{\b0}
+Dialogue: 1,0:14:36.51,0:14:38.80,Default,,0,0,0,,{\b1}You move like a chicken\Nwith its head cut off!{\b0}
+Dialogue: 1,0:14:38.85,0:14:40.89,Default,,0,0,0,,{\b1}I can't believe\Nyou were ranked number one!{\b0}
+Dialogue: 1,0:14:40.93,0:14:43.02,Default,,0,0,0,,{\b1}You're a disgrace\Nto heroes everywhere!{\b0}
+Dialogue: 1,0:14:43.06,0:14:45.77,Default,,0,0,0,,{\b1}[MANAGER 14A] It's like\NI lost control of my body.{\b0}
+Dialogue: 1,0:14:46.44,0:14:48.61,Default,,0,0,0,,{\b1}Hey, hey, hey!\NI hear you!{\b0}
+Dialogue: 1,0:14:48.69,0:14:50.57,Default,,0,0,0,,{\b1}Just stop hitting me!{\b0}
+Dialogue: 1,0:14:51.40,0:14:52.53,Default,,0,0,0,,{\b1}[LOLI]\NExplain!{\b0}
+Dialogue: 1,0:14:52.57,0:14:53.94,Default,,0,0,0,,{\b1}Why'd you destroy this place?{\b0}
+Dialogue: 1,0:14:53.99,0:14:55.78,Default,,0,0,0,,{\b1}And why have you been\Nharassing my friend?{\b0}
+Dialogue: 1,0:14:55.82,0:14:58.41,Default,,0,0,0,,{\b1}Your friend is the one\Nwho harassed me!{\b0}
+Dialogue: 1,0:14:59.08,0:15:00.41,Default,,0,0,0,,{\b1}[DJ SHINDIG]\NWhat the hell?{\b0}
+Dialogue: 1,0:15:00.45,0:15:02.25,Default,,0,0,0,,{\b1}Why doesn't\Nmy power work on her?{\b0}
+Dialogue: 1,0:15:03.08,0:15:06.29,Default,,0,0,0,,{\b1}My Trust Value has dipped,\Nbut it's not nothing.{\b0}
+Dialogue: 1,0:15:06.54,0:15:07.79,Default,,0,0,0,,{\b1}I don't understand.{\b0}
+Dialogue: 1,0:15:07.83,0:15:09.59,Default,,0,0,0,,{\b1}[LOLI]\NWhat are you waiting for?{\b0}
+Dialogue: 1,0:15:09.63,0:15:11.17,Default,,0,0,0,,{\b1}Apologize to her!{\b0}
+Dialogue: 1,0:15:11.21,0:15:13.09,Default,,0,0,0,,{\b1}Now!{\b0}
+Dialogue: 1,0:15:14.05,0:15:15.97,Default,,0,0,0,,{\b1}[whirring]{\b0}
+Dialogue: 1,0:15:16.76,0:15:18.43,Default,,0,0,0,,{\b1}[DJ SHINDIG]\NWatch it, kid.{\b0}
+Dialogue: 1,0:15:18.64,0:15:19.93,Default,,0,0,0,,{\b1}Don't push your luck.{\b0}
+Dialogue: 1,0:15:19.97,0:15:22.72,Default,,0,0,0,,{\b1}My crazy power might\Nnot work on you,{\b0}
+Dialogue: 1,0:15:22.81,0:15:24.98,Default,,0,0,0,,{\b1}but it still gets me hyped up.{\b0}
+Dialogue: 1,0:15:25.48,0:15:29.44,Default,,0,0,0,,{\b1}Now, there's that rush\Nof dopamine!{\b0}
+Dialogue: 1,0:15:29.94,0:15:31.73,Default,,0,0,0,,{\b1}[chuckles]{\b0}
+Dialogue: 1,0:15:34.19,0:15:35.82,Default,,0,0,0,,{\b1}[both grunt]{\b0}
+Dialogue: 1,0:15:37.61,0:15:39.45,Default,,0,0,0,,{\b1}[laughter]{\b0}
+Dialogue: 1,0:15:40.95,0:15:42.79,Default,,0,0,0,,{\b1}[groans]{\b0}
+Dialogue: 1,0:15:49.08,0:15:50.79,Default,,0,0,0,,{\b1}[thuds]{\b0}
+Dialogue: 1,0:15:52.38,0:15:54.38,Default,,0,0,0,,{\b1}[chuckles]{\b0}
+Dialogue: 1,0:16:03.64,0:16:05.18,Default,,0,0,0,,{\b1}[grunts]{\b0}
+Dialogue: 1,0:16:05.48,0:16:08.85,Default,,0,0,0,,{\b1}-[thwacks]\N-[screams]{\b0}
+Dialogue: 1,0:16:21.37,0:16:23.62,Default,,0,0,0,,{\b1}[fighting grunts]{\b0}
+Dialogue: 1,0:16:33.63,0:16:35.30,Default,,0,0,0,,{\b1}[rumbling]{\b0}
+Dialogue: 1,0:16:39.38,0:16:40.59,Default,,0,0,0,,{\b1}[gasps]{\b0}
+Dialogue: 1,0:16:40.64,0:16:42.18,Default,,0,0,0,,{\b1}Hang on!{\b0}
+Dialogue: 1,0:16:49.85,0:16:52.40,Default,,0,0,0,,{\b1}[fighting grunts]{\b0}
+Dialogue: 1,0:16:54.52,0:16:56.11,Default,,0,0,0,,{\b1}[thuds]{\b0}
+Dialogue: 1,0:16:56.44,0:16:58.19,Default,,0,0,0,,{\b1}[snickers]{\b0}
+Dialogue: 1,0:16:59.24,0:17:00.86,Default,,0,0,0,,{\b1}[gasps]{\b0}
+Dialogue: 1,0:17:09.00,0:17:10.12,Default,,0,0,0,,{\b1}[blasts]{\b0}
+Dialogue: 1,0:17:10.16,0:17:13.79,Default,,0,0,0,,{\b1}♪{\b0}
+Dialogue: 1,0:17:13.84,0:17:16.46,Default,,0,0,0,,{\b1}Try that!\NHit him where it hurts!{\b0}
+Dialogue: 1,0:17:18.80,0:17:21.63,Default,,0,0,0,,{\b1}[hollering]{\b0}
+Dialogue: 1,0:17:23.22,0:17:25.89,Default,,0,0,0,,{\b1}[hollering]{\b0}
+Dialogue: 1,0:17:27.60,0:17:29.68,Default,,0,0,0,,{\b1}[groans]{\b0}
+Dialogue: 1,0:17:34.48,0:17:36.15,Default,,0,0,0,,{\b1}-[thuds]\N-[groans]{\b0}
+Dialogue: 1,0:17:36.23,0:17:37.19,Default,,0,0,0,,{\b1}[electricity crackling]{\b0}
+Dialogue: 1,0:17:37.23,0:17:39.32,Default,,0,0,0,,{\b1}[shatters]{\b0}
+Dialogue: 1,0:17:40.57,0:17:44.45,Default,,0,0,0,,{\b1}A beautiful home run\Nfrom the great hero, Loli!{\b0}
+Dialogue: 1,0:17:45.07,0:17:46.20,Default,,0,0,0,,{\b1}[chuckles]{\b0}
+Dialogue: 1,0:17:47.49,0:17:50.79,Default,,0,0,0,,{\b1}-[LOLI] Thanks for the assist!\N-First live test, check!{\b0}
+Dialogue: 1,0:17:52.87,0:17:54.79,Default,,0,0,0,,{\b1}[panting]{\b0}
+Dialogue: 1,0:17:54.92,0:17:56.17,Default,,0,0,0,,{\b1}What's happening?{\b0}
+Dialogue: 1,0:17:56.21,0:17:58.38,Default,,0,0,0,,{\b1}[alarm blaring]{\b0}
+Dialogue: 1,0:18:01.01,0:18:02.88,Default,,0,0,0,,{\b1}[groaning]{\b0}
+Dialogue: 1,0:18:04.01,0:18:06.18,Default,,0,0,0,,{\b1}[MANAGER 14A]\NWe've lost control.{\b0}
+Dialogue: 1,0:18:06.22,0:18:08.77,Default,,0,0,0,,{\b1}Everyone, evacuate, now!{\b0}
+Dialogue: 1,0:18:10.47,0:18:11.89,Default,,0,0,0,,{\b1}That looks bad.{\b0}
+Dialogue: 1,0:18:12.02,0:18:13.77,Default,,0,0,0,,{\b1}We should go!{\b0}
+Dialogue: 1,0:18:14.85,0:18:17.73,Default,,0,0,0,,{\b1}[screaming]{\b0}
+Dialogue: 1,0:18:17.77,0:18:19.69,Default,,0,0,0,,{\b1}[maniacal laughter]{\b0}
+Dialogue: 1,0:18:21.74,0:18:24.07,Default,,0,0,0,,{\b1}[gasping]{\b0}
+Dialogue: 1,0:18:25.82,0:18:28.41,Default,,0,0,0,,{\b1}[maniacal laughter]{\b0}
+Dialogue: 1,0:18:30.04,0:18:31.66,Default,,0,0,0,,{\b1}[doors thud]{\b0}
+Dialogue: 1,0:18:32.66,0:18:34.16,Default,,0,0,0,,{\b1}[alarm blaring]{\b0}
+Dialogue: 1,0:18:34.21,0:18:35.46,Default,,0,0,0,,{\b1}[MANAGER 14A]\NHurry up!{\b0}
+Dialogue: 1,0:18:35.75,0:18:37.42,Default,,0,0,0,,{\b1}[LUO TONG]\NMiss Wang!{\b0}
+Dialogue: 1,0:18:39.67,0:18:41.80,Default,,0,0,0,,{\b1}Everyone safe?\NHow's Area Zero?{\b0}
+Dialogue: 1,0:18:42.05,0:18:44.76,Default,,0,0,0,,{\b1}[MANAGER 14A] The Fear.\NIt's leaking.{\b0}
+Dialogue: 1,0:18:45.76,0:18:47.30,Default,,0,0,0,,{\b1}You must go.{\b0}
+Dialogue: 1,0:18:49.43,0:18:51.06,Default,,0,0,0,,{\b1}[LOLI]\NDad!{\b0}
+Dialogue: 1,0:18:55.60,0:18:57.56,Default,,0,0,0,,{\b1}Loli?\NWhy are you here?{\b0}
+Dialogue: 1,0:18:57.90,0:18:59.98,Default,,0,0,0,,{\b1}And what's that armor\Nyou have on?{\b0}
+Dialogue: 1,0:19:00.02,0:19:02.19,Default,,0,0,0,,{\b1}This suit, is this the project{\b0}
+Dialogue: 1,0:19:02.23,0:19:04.57,Default,,0,0,0,,{\b1}you were working on back\Nat the house?{\b0}
+Dialogue: 1,0:19:05.70,0:19:07.03,Default,,0,0,0,,{\b1}Professor.{\b0}
+Dialogue: 1,0:19:07.07,0:19:09.41,Default,,0,0,0,,{\b1}The man who attacked\Nus is still inside.{\b0}
+Dialogue: 1,0:19:10.33,0:19:12.08,Default,,0,0,0,,{\b1}No need to worry.{\b0}
+Dialogue: 1,0:19:12.20,0:19:14.04,Default,,0,0,0,,{\b1}Ghostblade is here.{\b0}
+Dialogue: 1,0:19:16.41,0:19:18.96,Default,,0,0,0,,{\b1}[WANG]\NGhostblade is MG's top hero.{\b0}
+Dialogue: 1,0:19:19.00,0:19:21.21,Default,,0,0,0,,{\b1}I think he's ranked\Nnumber five.{\b0}
+Dialogue: 1,0:19:21.25,0:19:22.59,Default,,0,0,0,,{\b1}♪{\b0}
+Dialogue: 1,0:19:24.76,0:19:27.47,Default,,0,0,0,,{\b1}Have you completely\Nforgotten what we discussed?{\b0}
+Dialogue: 1,0:19:27.76,0:19:31.22,Default,,0,0,0,,{\b1}You're here to do research,\Nnot play hero like a child!{\b0}
+Dialogue: 1,0:19:31.85,0:19:33.89,Default,,0,0,0,,{\b1}I never want to hear\Nabout this again.{\b0}
+Dialogue: 1,0:19:33.93,0:19:36.52,Default,,0,0,0,,{\b1}You need to let this dream go!{\b0}
+Dialogue: 1,0:19:38.35,0:19:39.61,Default,,0,0,0,,{\b1}Please, sir!{\b0}
+Dialogue: 1,0:19:39.65,0:19:41.65,Default,,0,0,0,,{\b1}If it weren't for Loli\Nand her suit,{\b0}
+Dialogue: 1,0:19:41.77,0:19:44.44,Default,,0,0,0,,{\b1}we would still be trapped\Ninside with that madman.{\b0}
+Dialogue: 1,0:19:44.86,0:19:47.28,Default,,0,0,0,,{\b1}Truth is,\Nshe's saved me twice.{\b0}
+Dialogue: 1,0:19:47.32,0:19:49.45,Default,,0,0,0,,{\b1}Loli doesn't have\Nto dream anymore.{\b0}
+Dialogue: 1,0:19:49.49,0:19:51.08,Default,,0,0,0,,{\b1}Because she is a hero!{\b0}
+Dialogue: 1,0:19:51.12,0:19:53.20,Default,,0,0,0,,{\b1}♪{\b0}
+Dialogue: 1,0:19:53.24,0:19:54.45,Default,,0,0,0,,{\b1}Perhaps so.{\b0}
+Dialogue: 1,0:19:54.49,0:19:56.25,Default,,0,0,0,,{\b1}But I'm her father.{\b0}
+Dialogue: 1,0:19:56.41,0:19:57.83,Default,,0,0,0,,{\b1}[LOLI]\NDad.{\b0}
+Dialogue: 1,0:19:57.96,0:20:00.42,Default,,0,0,0,,{\b1}You're worried\Nabout this stuff, right?{\b0}
+Dialogue: 1,0:20:00.92,0:20:02.25,Default,,0,0,0,,{\b1}What is it, anyway?{\b0}
+Dialogue: 1,0:20:02.42,0:20:04.09,Default,,0,0,0,,{\b1}[gasps]\NHuh?{\b0}
+Dialogue: 1,0:20:04.55,0:20:06.05,Default,,0,0,0,,{\b1}Impossible.{\b0}
+Dialogue: 1,0:20:06.09,0:20:08.30,Default,,0,0,0,,{\b1}How did you manage\Nto pick it up with your hand?{\b0}
+Dialogue: 1,0:20:09.59,0:20:14.72,Default,,0,0,0,,{\b1}♪{\b0}
+Dialogue: 1,0:20:15.81,0:20:18.23,Default,,0,0,0,,{\b1}[alarm blaring]{\b0}
+Dialogue: 1,0:20:18.27,0:20:25.36,Default,,0,0,0,,{\b1}♪{\b0}
+Dialogue: 1,0:20:26.65,0:20:29.57,Default,,0,0,0,,{\b1}[LUO] The attack did cause\Na sample of Fear to leak out,{\b0}
+Dialogue: 1,0:20:29.70,0:20:31.82,Default,,0,0,0,,{\b1}but it hasn't become\Nwidespread.{\b0}
+Dialogue: 1,0:20:32.78,0:20:35.49,Default,,0,0,0,,{\b1}The incident led\Nto a surprise discovery.{\b0}
+Dialogue: 1,0:20:35.62,0:20:38.79,Default,,0,0,0,,{\b1}There's a material that\Ncompletely suppresses Fear.{\b0}
+Dialogue: 1,0:20:39.58,0:20:41.63,Default,,0,0,0,,{\b1}It came\Nfrom an alien spacecraft.{\b0}
+Dialogue: 1,0:20:41.67,0:20:44.00,Default,,0,0,0,,{\b1}I gathered it\Nfrom the site of a crash.{\b0}
+Dialogue: 1,0:20:44.25,0:20:47.30,Default,,0,0,0,,{\b1}Back then, we were more\Nfocused on the crash itself.{\b0}
+Dialogue: 1,0:20:47.88,0:20:49.67,Default,,0,0,0,,{\b1}I looked right past it.{\b0}
+Dialogue: 1,0:20:50.01,0:20:52.22,Default,,0,0,0,,{\b1}The alien material defies\Nthe laws{\b0}
+Dialogue: 1,0:20:52.26,0:20:54.06,Default,,0,0,0,,{\b1}and energy of our world.{\b0}
+Dialogue: 1,0:20:54.18,0:20:56.89,Default,,0,0,0,,{\b1}Including Fear and Trust.{\b0}
+Dialogue: 1,0:20:57.06,0:20:58.18,Default,,0,0,0,,{\b1}Trust?{\b0}
+Dialogue: 1,0:20:58.23,0:20:59.85,Default,,0,0,0,,{\b1}So, powers from Trust Value{\b0}
+Dialogue: 1,0:20:59.89,0:21:01.90,Default,,0,0,0,,{\b1}would be rendered useless?{\b0}
+Dialogue: 1,0:21:02.15,0:21:03.19,Default,,0,0,0,,{\b1}Really?{\b0}
+Dialogue: 1,0:21:03.40,0:21:05.78,Default,,0,0,0,,{\b1}Yes.\NSo, armed with this material,{\b0}
+Dialogue: 1,0:21:05.82,0:21:08.74,Default,,0,0,0,,{\b1}we could isolate both\Nthe values of Trust and Fear{\b0}
+Dialogue: 1,0:21:08.78,0:21:10.45,Default,,0,0,0,,{\b1}and insert them\Ninto medications.{\b0}
+Dialogue: 1,0:21:10.49,0:21:12.53,Default,,0,0,0,,{\b1}That said, we must\Nconduct a survey{\b0}
+Dialogue: 1,0:21:12.57,0:21:14.87,Default,,0,0,0,,{\b1}of the spaceship wreckage\Nimmediately!{\b0}
+Dialogue: 1,0:21:17.12,0:21:19.20,Default,,0,0,0,,{\b1}[groaning]{\b0}
+Dialogue: 1,0:21:21.50,0:21:23.50,Default,,0,0,0,,{\b1}[DJ SHINDIG]\NSomebody please help me.{\b0}
+Dialogue: 1,0:21:23.71,0:21:27.80,Default,,0,0,0,,{\b1}I've never felt so hopeless,\Nand it hurts so bad!{\b0}
+Dialogue: 1,0:21:28.42,0:21:31.30,Default,,0,0,0,,{\b1}The world better\Nnot forget DJ Shindig.{\b0}
+Dialogue: 1,0:21:31.72,0:21:33.39,Default,,0,0,0,,{\b1}I reached the top\Nof the rankings{\b0}
+Dialogue: 1,0:21:33.43,0:21:34.93,Default,,0,0,0,,{\b1}faster than anyone else!{\b0}
+Dialogue: 1,0:21:34.97,0:21:36.93,Default,,0,0,0,,{\b1}[groaning]{\b0}
+Dialogue: 1,0:21:42.06,0:21:43.90,Default,,0,0,0,,{\b1}I did what you asked of me!{\b0}
+Dialogue: 1,0:21:44.35,0:21:47.02,Default,,0,0,0,,{\b1}I found out exactly\Nwhat goes on there!{\b0}
+Dialogue: 1,0:21:47.07,0:21:49.65,Default,,0,0,0,,{\b1}C'mon, I can't die like this!{\b0}
+Dialogue: 1,0:21:49.99,0:21:52.07,Default,,0,0,0,,{\b1}Don't let them torture me!{\b0}
+Dialogue: 1,0:21:52.49,0:21:53.66,Default,,0,0,0,,{\b1}I'm begging you.{\b0}
+Dialogue: 1,0:21:53.70,0:21:56.99,Default,,0,0,0,,{\b1}I just need one,\Njust one spotlight.{\b0}
+Dialogue: 1,0:21:57.24,0:21:59.20,Default,,0,0,0,,{\b1}[MASKED MAN]\NI have a way to help you.{\b0}
+Dialogue: 1,0:21:59.29,0:22:00.83,Default,,0,0,0,,{\b1}Luo Tong.{\b0}
+Dialogue: 1,0:22:00.87,0:22:03.54,Default,,0,0,0,,{\b1}You have our full permission\Nto survey the wreckage.{\b0}
+Dialogue: 1,0:22:03.58,0:22:04.67,Default,,0,0,0,,{\b1}Great.{\b0}
+Dialogue: 1,0:22:04.71,0:22:06.21,Default,,0,0,0,,{\b1}I'll go and get started!{\b0}
+Dialogue: 1,0:22:06.25,0:22:07.59,Default,,0,0,0,,{\b1}[MASKED MAN]\NBut right now,{\b0}
+Dialogue: 1,0:22:07.63,0:22:09.92,Default,,0,0,0,,{\b1}you have a more\Nimportant mission.{\b0}
+Dialogue: 1,0:22:09.96,0:22:12.30,Default,,0,0,0,,{\b1}♪{\b0}
+
+ 
